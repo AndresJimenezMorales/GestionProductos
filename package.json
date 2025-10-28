@@ -1,0 +1,17 @@
+{
+  "name": "gestion_tienda_api",
+  "version": "1.0.0",
+  "description": "API mínima para Gestion_tienda (Express + MySQL)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mysql2": "^3.10.2"
+  }
+}
